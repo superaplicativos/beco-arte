@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beco Street - Marketplace de arte democratizada. Obras originais de artistas renomados.">
+    <title>Beco Street - Arte Original Democratizada</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logos/logo-beco.png" alt="Beco Street">
+                </div>
+                <nav class="nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="sobre.html">Quem Somos</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                    </ul>
+                </nav>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Buscar obras...">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Arte Original Democratizada</h1>
+                <p>Conectando criadores e entusiastas em uma plataforma inclusiva e vibrante</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters" id="galeria">
+        <div class="container">
+            <h2>Explore Nossa Coleção</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="pintura">Pintura</button>
+                <button class="filter-btn" data-category="cartoon">Cartoon</button>
+                <button class="filter-btn" data-category="escultura">Escultura</button>
+                <button class="filter-btn" data-category="colecionaveis">Colecionáveis</button>
+                <button class="filter-btn" data-category="obras">Obras</button>
+            </div>
+
+            <div class="sort-options">
+                <label for="sortSelect">Ordenar por:</label>
+                <select id="sortSelect">
+                    <option value="default">Padrão</option>
+                    <option value="price-asc">Preço: Menor para Maior</option>
+                    <option value="price-desc">Preço: Maior para Menor</option>
+                    <option value="name-asc">Nome: A-Z</option>
+                    <option value="name-desc">Nome: Z-A</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products">
+        <div class="container">
+            <div id="productCount" class="product-count"></div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Beco Street</h3>
+                    <p>Democratizando o acesso à arte original</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobre.html">Quem Somos</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Sobre o Projeto</h3>
+                    <p>Site estático criado para preservação de conteúdo.<br>
+                    Todas as obras e direitos pertencem aos artistas originais.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Beco Street. Todos os direitos reservados aos artistas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

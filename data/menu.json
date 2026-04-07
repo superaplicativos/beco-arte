@@ -1,0 +1,41 @@
+{
+  "menu_principal": [
+    {
+      "label": "Home",
+      "url": "https://www.becostreet.com.br/"
+    },
+    {
+      "label": "Quem Somos",
+      "url": "https://www.becostreet.com.br/quem-somos/"
+    },
+    {
+      "label": "Marketplace",
+      "url": "https://www.becostreet.com.br/marketplace/"
+    },
+    {
+      "label": "Galerias",
+      "url": "https://www.becostreet.com.br/galerias/"
+    },
+    {
+      "label": "Blog",
+      "url": "https://www.becostreet.com.br/blog/"
+    },
+    {
+      "label": "Perguntas Frequentes",
+      "url": "https://www.becostreet.com.br/perguntas-frequentes/"
+    },
+    {
+      "label": "Fale Conosco",
+      "url": "https://www.becostreet.com.br/fale-conosco/"
+    },
+    {
+      "label": "Login",
+      "url": "https://www.becostreet.com.br/login/"
+    }
+  ],
+  "funcionalidades": [
+    "Wishlist",
+    "Rastreamento de pedidos",
+    "Carrinho de compras"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "titulo": "Quem Somos - Beco Street",
+  "missao": "O Beco Street nasceu da visão compartilhada de um Artista e um Colecionador apaixonados, unidos pelo desejo comum de democratizar o acesso à arte original.",
+  "descricao": "Plataforma de arte democratizada que conecta criadores e entusiastas, removendo barreiras tradicionais do mercado de arte e oferecendo uma experiência inclusiva e vibrante.",
+  "objetivos": [
+    "Remover obstáculos tradicionais no mercado de arte",
+    "Fornecer plataforma para criadores compartilharem obras",
+    "Permitir compra a preços justos",
+    "Construir comunidade inclusiva e vibrante"
+  ],
+  "servicos": [
+    {
+      "titulo": "Suporte Total",
+      "descricao": "Orientação personalizada sobre obras e artistas"
+    },
+    {
+      "titulo": "Obras Autênticas",
+      "descricao": "Tecnologia avançada verificando autenticidade das peças"
+    },
+    {
+      "titulo": "Compra Imediata",
+      "descricao": "Opção de compra direta além de leilões"
+    },
+    {
+      "titulo": "Leilões Dinâmicos",
+      "descricao": "Experiências de lances em tempo real"
+    },
+    {
+      "titulo": "Entrega Eficiente",
+      "descricao": "Logística especializada para transporte de obras (nacional e internacional)"
+    },
+    {
+      "titulo": "Exposições",
+      "descricao": "Showcases virtuais com artistas emergentes e estabelecidos"
+    },
+    {
+      "titulo": "Rastreamento",
+      "descricao": "Monitoramento em tempo real do status da compra"
+    },
+    {
+      "titulo": "Compras Internacionais",
+      "descricao": "Suporte a transações multi-moeda"
+    }
+  ],
+  "artistas_destaque": [
+    "Enivo",
+    "Tché Ruggi",
+    "Shell Osmo",
+    "MC Ratinho",
+    "MC Neguim",
+    "MC Hevertinho",
+    "MC KF",
+    "MC Bigode",
+    "Gui Vieira"
+  ],
+  "filosofia": "Cada obra selecionada para nossa plataforma não apenas reflete a habilidade e a visão de seus criadores, mas também simboliza nossa dedicação em oferecer uma experiência rica e significativa."
+}

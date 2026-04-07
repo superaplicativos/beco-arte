@@ -1,0 +1,24 @@
+{
+  "nome_site": "Beco Street",
+  "url_original": "https://www.becostreet.com.br",
+  "logo": "https://becostreet.com.br/wp-content/uploads/2024/04/logo-beco.fw_-1.png",
+  "tipo": "E-commerce de Arte",
+  "descricao": "Marketplace de arte democratizada conectando artistas e colecionadores",
+  "data_clonagem": "2026-04-07",
+  "total_produtos_extraidos": 67,
+  "categorias_extraidas": 16,
+  "observacoes": [
+    "Site original desenvolvido em WordPress/WooCommerce",
+    "Imagens hospedadas em /wp-content/uploads/",
+    "Produtos organizados por múltiplas categorias",
+    "Preços variam de R$ 220,00 a R$ 480.000,00",
+    "Alguns produtos sem preço definido (provavelmente sob consulta)"
+  ],
+  "proximos_passos": [
+    "Baixar todas as imagens dos produtos",
+    "Baixar logo e assets visuais",
+    "Criar template HTML5 responsivo",
+    "Implementar galeria de produtos estática",
+    "Preparar para deploy no GitHub Pages"
+  ]
+}

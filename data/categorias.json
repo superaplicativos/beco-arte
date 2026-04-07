@@ -1,0 +1,100 @@
+{
+  "categorias": [
+    {
+      "nome": "Pintura",
+      "slug": "pintura",
+      "total_produtos": 67,
+      "url": "https://www.becostreet.com.br/product-category/pintura/"
+    },
+    {
+      "nome": "Cartoon",
+      "slug": "cartoon",
+      "total_produtos": 18,
+      "url": "https://www.becostreet.com.br/product-category/cartoon/"
+    },
+    {
+      "nome": "Colecionáveis",
+      "slug": "colecionaveis",
+      "total_produtos": 17,
+      "url": "https://www.becostreet.com.br/product-category/colecionaveis/"
+    },
+    {
+      "nome": "Obras",
+      "slug": "obras",
+      "total_produtos": 21,
+      "url": "https://www.becostreet.com.br/product-category/obras/"
+    },
+    {
+      "nome": "Escultura",
+      "slug": "escultura",
+      "total_produtos": 5,
+      "url": "https://www.becostreet.com.br/product-category/escultura/"
+    },
+    {
+      "nome": "Abstrato",
+      "slug": "abstrato",
+      "total_produtos": 11,
+      "url": "https://www.becostreet.com.br/product-category/abstrato/"
+    },
+    {
+      "nome": "Antiguidade",
+      "slug": "antiguidade",
+      "total_produtos": 11,
+      "url": "https://www.becostreet.com.br/product-category/antiguidade/"
+    },
+    {
+      "nome": "Aquarela",
+      "slug": "aquarela",
+      "total_produtos": 0,
+      "url": "https://www.becostreet.com.br/product-category/aquarela/"
+    },
+    {
+      "nome": "Colagem",
+      "slug": "colagem",
+      "total_produtos": 0,
+      "url": "https://www.becostreet.com.br/product-category/colagem/"
+    },
+    {
+      "nome": "Desenho",
+      "slug": "desenho",
+      "total_produtos": 4,
+      "url": "https://www.becostreet.com.br/product-category/desenho/"
+    },
+    {
+      "nome": "Figurativo",
+      "slug": "figurativo",
+      "total_produtos": 17,
+      "url": "https://www.becostreet.com.br/product-category/figurativo/"
+    },
+    {
+      "nome": "Geométrico",
+      "slug": "geometrico",
+      "total_produtos": 1,
+      "url": "https://www.becostreet.com.br/product-category/geometrico/"
+    },
+    {
+      "nome": "Madeira",
+      "slug": "madeira",
+      "total_produtos": 8,
+      "url": "https://www.becostreet.com.br/product-category/madeira/"
+    },
+    {
+      "nome": "Original",
+      "slug": "original",
+      "total_produtos": 25,
+      "url": "https://www.becostreet.com.br/product-category/original/"
+    },
+    {
+      "nome": "Retrato",
+      "slug": "retrato",
+      "total_produtos": 1,
+      "url": "https://www.becostreet.com.br/product-category/retrato/"
+    },
+    {
+      "nome": "Black Friday",
+      "slug": "black-friday",
+      "total_produtos": 1,
+      "url": "https://www.becostreet.com.br/product-category/black-friday/"
+    }
+  ]
+}
