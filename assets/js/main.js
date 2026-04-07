@@ -5,6 +5,7 @@ let allProducts = [];
 let filteredProducts = [];
 let currentCategory = 'all';
 let currentSearch = '';
+const WHATSAPP_NUMBER = '5511994317886';
 
 // Inicializar quando o DOM estiver pronto
 document.addEventListener('DOMContentLoaded', function() {
@@ -157,6 +158,8 @@ function createProductCard(product) {
     const categoriesHTML = categoriesToShow.map(cat =>
         `<span class="category-tag">${cat}</span>`
     ).join('');
+    const whatsappMessage = `Estava no site do Beco Arte e quero comprar a obra ${product.nome}.`;
+    const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
 
     card.innerHTML = `
         <div class="product-image">
@@ -172,6 +175,11 @@ function createProductCard(product) {
             <div class="product-price">${priceDisplay}</div>
             <div class="product-categories">
                 ${categoriesHTML}
+            </div>
+            <div class="product-actions">
+                <a class="btn-primary product-buy-btn" href="${whatsappLink}" target="_blank" rel="noopener noreferrer">
+                    Comprar pelo WhatsApp
+                </a>
             </div>
         </div>
     `;

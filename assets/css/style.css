@@ -292,6 +292,16 @@ img {
     margin-top: auto;
 }
 
+.product-actions {
+    margin-top: 1rem;
+}
+
+.product-buy-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
 .category-tag {
     display: inline-block;
     padding: 0.25rem 0.75rem;
